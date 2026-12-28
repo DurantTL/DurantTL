@@ -58,8 +58,9 @@ I'm the **Director of Communication** for the **Iowa-Missouri Conference of Seve
 
 ## 🛠️ Recent public work
 
+- **[imsda.org redesign](https://imsda.org)** — Five-week overhaul of the conference website, live December 2026: a phone-first layout with search and Find a church up front, a custom event calendar with Sabbath sunset times and offerings, instant search from any page, an updated staff, pastor and church directory, and the printed 2027 calendar as a flip-through booklet. Phone PageSpeed scores of 95–100.
 - **[IMAdventist mobile app](https://github.com/DurantTL/IMAdventist-App)** — An iOS and Android prototype for events, clubs, and Camp Heritage. It uses sample data so families can try event registration and club leaders can take attendance.
-- **[JoyPair contribution](https://github.com/theoabw/JoyPair/pull/17)** — I contributed a fix that lets JoyPair detect Joy-Cons through an Insignia Bluetooth adapter on Windows 11.
+- **[JoyPair contribution](https://github.com/theoabw/JoyPair/pull/17)** — I contributed a fix, now merged upstream, that lets JoyPair detect Joy-Cons through an Insignia Bluetooth adapter on Windows 11.
 
 ## 📊 Impact at a glance
 
@@ -89,18 +90,13 @@ I'm the **Director of Communication** for the **Iowa-Missouri Conference of Seve
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Multi-State Nonprofit Website Rebuild</h3>
-      <sub>Iowa-Missouri Conference</sub><br /><br />
-      WordPress · Content strategy · analytics
-    </td>
-    <td width="50%" valign="top">
       <h3>🎨 Brand System</h3>
       <sub>Web · print · social · live events</sub><br /><br />
       Adobe Creative Suite · brand governance · templates
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🎥 Live Event Production</h3>
       <sub>Nevada SDA dual PTZ camera system (2025) · SWAU basketball broadcasts · SWAU Graduation 2020</sub><br /><br />
       Live direction · multi-camera · livestreaming
