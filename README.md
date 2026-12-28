@@ -59,7 +59,6 @@ I'm the **Director of Communication** for the **Iowa-Missouri Conference of Seve
 ## 🛠️ Recent public work
 
 - **[IMAdventist mobile app](https://github.com/DurantTL/IMAdventist-App)** — An iOS and Android prototype for events, clubs, and Camp Heritage. It uses sample data so families can try event registration and club leaders can take attendance.
-- **[SlateBox for macOS](https://github.com/DurantTL/ClipVault)** — I built SlateBox to copy and verify footage from camera cards, find the steadiest parts of a shot, and export selected clips for editing.
 - **[JoyPair contribution](https://github.com/theoabw/JoyPair/pull/17)** — I contributed a fix that lets JoyPair detect Joy-Cons through an Insignia Bluetooth adapter on Windows 11.
 
 ## 📊 Impact at a glance
@@ -73,18 +72,18 @@ I'm the **Director of Communication** for the **Iowa-Missouri Conference of Seve
   </tr>
 </table>
 
-## 🚀 More projects
+## 🗂️ Previous work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>📝 Camporee 2026 Registration System</h3>
-      <sub>IMSDA · 2025–2026</sub><br /><br />
+      <sub>IMSDA · Completed 2026</sub><br /><br />
       Fluent Forms · Apps Script · PDFShift
     </td>
     <td width="50%" valign="top">
       <h3>🌱 Camp Meeting 2026: "Rooted Together"</h3>
-      <sub>IMSDA · 2026</sub><br /><br />
+      <sub>IMSDA · Completed 2026</sub><br /><br />
       Photography · video · live AV · promotional design
     </td>
   </tr>
