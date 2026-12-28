@@ -1,4 +1,3 @@
-<!-- Static header — drop this PNG into assets/ as profile-banner.png -->
 <p align="center">
   <img src="assets/profile-banner.png" alt="Caleb Durant: Strategic Communications, Brand and Digital Engagement" width="100%" />
 </p>
@@ -32,10 +31,10 @@ I'm the **Director of Communication** for the **Iowa-Missouri Conference of Seve
       <a href="https://github.com/DurantTL/IMSDA-Events"><img src="assets/imadventist-events-home.jpg" alt="IMAdventist public home page" width="100%" /></a>
       <h3><img src="https://events.imsda.org/brand/imadventist-symbol.png" alt="IMAdventist logo" width="28" /> <a href="https://github.com/DurantTL/IMSDA-Events">IMAdventist: Events & Club Ministry</a></h3>
       <sub>Iowa-Missouri Conference · <a href="https://events.imsda.org">events.imsda.org</a></sub>
-      <p>One place to find events, register a family or a whole club, run check-in, and keep Pathfinder and Adventurer club records up to date.</p>
+      <p>Families can register together for events. Pathfinder and Adventurer leaders use the same site to manage rosters, forms, monthly records, and year-end reports.</p>
       <ul>
         <li>Household and club registration with live pricing, promo codes, waitlists, and Square payments</li>
-        <li>Club portal for rosters, forms, Monthly Records, honors, and the Year-End Report</li>
+        <li>Club directors can import honors from spreadsheets and see which patches to order</li>
         <li>Coordinator dashboards, a no-code form builder, and QR check-in with an offline-safe queue</li>
         <li>Built to protect young people's records: server-side permissions, two-step sign-in, and encrypted data</li>
       </ul>
@@ -45,17 +44,23 @@ I'm the **Director of Communication** for the **Iowa-Missouri Conference of Seve
       <a href="https://github.com/DurantTL/IMConnected"><img src="assets/imconnected-home.jpg" alt="IMConnected story magazine home page" width="100%" /></a>
       <h3>📰 <a href="https://github.com/DurantTL/IMConnected">IMConnected: Stories of Faith in Action</a></h3>
       <sub>Iowa-Missouri Conference · <a href="https://stories.imadventist.org">stories.imadventist.org</a></sub>
-      <p>The conference's online story magazine. Church members send in stories, editors review and publish them from one dashboard, and published stories feed the twice-monthly IMConnected newsletter.</p>
+      <p>Church members submit stories to the conference's online magazine. Editors review every story before publication and select stories for the twice-monthly IMConnected newsletter.</p>
       <ul>
         <li>Magazine front page with sections, newsletter issues, announcements, search, and RSS</li>
         <li>Story submission form for church members, with photo uploads and spam protection</li>
         <li>Editor dashboard with a drag-and-drop story builder, autosave, version history, and scheduled publishing</li>
-        <li>Every story is reviewed by a person before it reaches the public site</li>
+        <li>Editors can turn published stories into newsletter drafts in Mailchimp or Constant Contact</li>
       </ul>
       <sub>Astro · Node.js · SQLite · Docker</sub>
     </td>
   </tr>
 </table>
+
+## 🛠️ Recent public work
+
+- **[IMAdventist mobile app](https://github.com/DurantTL/IMAdventist-App)** — An iOS and Android prototype for events, clubs, and Camp Heritage. It uses sample data so families can try event registration and club leaders can take attendance.
+- **[SlateBox for macOS](https://github.com/DurantTL/ClipVault)** — I built SlateBox to copy and verify footage from camera cards, find the steadiest parts of a shot, and export selected clips for editing.
+- **[JoyPair contribution](https://github.com/theoabw/JoyPair/pull/17)** — I contributed a fix that lets JoyPair detect Joy-Cons through an Insignia Bluetooth adapter on Windows 11.
 
 ## 📊 Impact at a glance
 
